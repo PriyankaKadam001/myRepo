@@ -1,0 +1,11 @@
+[#mf-slot-components]
+== Slot components and Module Federation
+
+*Slot components* are used to load dynamic content in OneCX. They are loaded using *Module Federation* and are registered as *remote components*.
+
+=== Execution Flow
+
+*Route/Slot Configuration*
+
+Slot uses 
+

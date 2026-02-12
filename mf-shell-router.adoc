@@ -1,0 +1,22 @@
+[#mf-shell-router]
+== Module federation and shell router
+ In *Shell router*, Module Federation is used to dynamically load microfrontend modules based on matched route configuration.
+
+== Execution flow
+
+*On Application start*
+
+* Configuration service fetches *base route* of shell URL
+*  Workspace config provides for each microfrontend:
+  - remoteEntry URL
+  - exposedModule
+  - technology (e.g. Angular, WebComponent)
+  - permissions, titles, etc.
+* Router service converts route metadata from workspace configuration to angular route where *loadChildren callback* is configured to load *microfrontend module* using *loadRemoteModule* from `@angular-architects/module-federation`
+* static, dynamic routes are registered with Angular router
+
+
+*On route navigation*
+* On Route activation, shell router requests the exposed component from the remote module
+* The shell uses *Module Federation* to load the module binded to the route configuration
+* 

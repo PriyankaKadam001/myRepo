@@ -1,0 +1,15 @@
+[#usage-of-module-federation]
+== Usage of Module Federation in OneCX
+In OneCX, *Module federation* is used to load dynamic content, expose reusable component, dependancy sharing.
+
+Following are place where module federation is used in OneCX:
+
+.Features
+[.stripes-even,cols="20,~"]
+|===
+| Name  | Description
+| xref:./mf-preloaders.adoc[Preloaders] | Preloaders register Module Federation share scopes
+| xref:./mf-shell-router.adoc[Shel router] | Shell router
+| xref:./mf-slot-components.adoc[Slot components] | Slot components
+| xref:./mf-authentication-service.adoc[Authentication service] | Authentication service
+|===
